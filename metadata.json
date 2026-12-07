@@ -1,0 +1,6 @@
+{
+  "name": "AegisGuard",
+  "description": "Enterprise Device Owner anti-theft tracker, telemetry agent, and remote lock guard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

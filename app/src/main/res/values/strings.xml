@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AegisGuard</string>
+    <string name="device_admin_label">AegisGuard Device Protection</string>
+    <string name="device_admin_description">Enforces enterprise anti-theft Device Owner policies, remote lock, and persistent recovery telemetry.</string>
+    <string name="notification_channel_tracking_name">AegisGuard Persistent Shield</string>
+    <string name="notification_channel_tracking_desc">Maintains background location check-ins and remote lock readiness.</string>
+    <string name="notification_channel_alert_name">Stolen Mode Lock Alert</string>
+    <string name="notification_channel_alert_desc">High-priority full-screen lock notification when device is marked stolen.</string>
+    <string name="notification_tracking_title">AegisGuard Shield Active</string>
+    <string name="notification_tracking_body">Telemetry check-ins synchronized with Mother Web.</string>
+    <string name="lock_default_message">This device is protected by AegisGuard Enterprise Security and has been locked remotely by its owner.</string>
+</resources>
